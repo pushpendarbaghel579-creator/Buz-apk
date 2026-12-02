@@ -1,0 +1,6 @@
+{
+  "name": "SamparkWA",
+  "description": "Mobile-first WhatsApp CRM for Indian Clinics, Salons, and Coaching Centers with pipeline tracking, appointment scheduling, UPI fee reminders, and AI auto-reply.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
